@@ -58,10 +58,15 @@ def divide(a,b):
         print("Program excecutted...")
 divide(10,0) """
 
-#OPEN A FILE THAT DOESN'T EXIST AND PRINTT A FRIENDLY ERROR
+""" #OPEN A FILE THAT DOESN'T EXIST AND PRINTT A FRIENDLY ERROR
 try:
     with open("data.txt","r")as file:
         data=file.read()
         print(data)
 except:
-    print("File not found!!!")
+    print("File not found!!!") """
+
+
+contact=[]
+if contact==[]:
+    print("Yes")
