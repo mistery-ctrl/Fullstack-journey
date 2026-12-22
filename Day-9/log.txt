@@ -1,0 +1,3 @@
+INFO: server started
+ERROR: disk full 
+WARNING: low memory

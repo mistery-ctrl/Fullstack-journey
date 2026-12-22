@@ -53,6 +53,7 @@ class Library:
                     print("This book is not issued!")
                 return
         print("Book is not found!")
+    @log_action
     def show_book(self):
         if not self.books:
             print("Library is empty!")
